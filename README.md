@@ -314,7 +314,7 @@ The notebook also reloads the exported CSV and validates the generated file to e
 ## 1. Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/AmruthaImmidisetti/data-preprocessing-pipeline.git
 ```
 
 Navigate into the project directory:
@@ -406,11 +406,3 @@ This project demonstrates a complete data preprocessing workflow for preparing a
 The pipeline systematically handles missing values, duplicate records, outliers, categorical variables, and numerical feature scaling. Visualizations and programmatic validation are used to verify the effectiveness of the transformations.
 
 The resulting `cleaned_dataset.csv` provides a structured and machine-readable dataset that can be used as input for subsequent machine learning tasks.
-
----
-
-# Author
-
-**Amrutha Varshini Immidisetti**
-
-Data Science / Machine Learning Project
